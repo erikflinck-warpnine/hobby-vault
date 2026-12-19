@@ -2,6 +2,12 @@
 
 A private, English-language inventory for a single workshop. Phones and desktops use the same server. Docker starts with an empty inventory. The optional local demo uses sample records.
 
+## Installation guide
+
+[Read on GitHub](docs/Installation-Guide.md) · [PDF](docs/Installation-Guide.pdf) · [Editable Word document](docs/Installation-Guide.docx)
+
+The guide covers Ubuntu, Docker Compose, Nginx Proxy Manager, AdGuard Home, HTTPS, NFC labels and backups. Replace the example hostname and LAN addresses with your own before running the commands.
+
 ## Install on Ubuntu
 
 Install Docker Engine with Compose v2 and OpenSSL. Extract the archive, then run these commands from its parent directory.
