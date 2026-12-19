@@ -1,0 +1,16 @@
+.env
+node_modules
+*.db*
+*.dump
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql
+*.sqlite*
+*.log
+*.zip
+cookies
+backups/
